@@ -1,4 +1,3 @@
-# Contributing
 To contribute, knowledge of Python, HTML, CSS, and Glade GTK designer is helpful.  
 All of the changes are made to the development branch until they are ready for release. If you want to contribute make a pull request to that branch.
 ## Python
